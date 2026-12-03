@@ -1,0 +1,6 @@
+{
+  "name": "TubeCraft Studio — YouTube SEO 與文案一鍵生成器",
+  "description": "專為 YouTube 創作者設計的 SEO 文案一鍵生成器與即時語音 AI 創作者助手，快速產出高 CTR 標題、優化描述欄與社群宣傳貼文。",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
